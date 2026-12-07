@@ -39,3 +39,7 @@ img {
   overflow: hidden;
   display: inline-block;
 }
+a {
+  -webkit-tap-highlight-color: #0000;
+  text-decoration: none;
+}

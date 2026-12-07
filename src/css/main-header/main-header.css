@@ -1,5 +1,6 @@
 @import url("./header-top/main-header-top.css");
 @import url("./header-middle/main-header-middle.css");
+@import url("./header-bottom/main-header-bottom.css");
 .main-header {
   width: 100%;
   height: 168px;

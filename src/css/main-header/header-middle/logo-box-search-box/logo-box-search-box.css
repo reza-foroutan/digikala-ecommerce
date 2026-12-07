@@ -61,8 +61,18 @@
         outline: none;
         color: var(--color-neutral-700);
         font-family: var(--font-family);
+        caret-color: var(--color-secondary-700);
+      }
+      &::placeholder {
+        outline: none;
+        color: var(--color-neutral-700);
+        font-family: var(--font-family);
         border: none;
         caret-color: var(--color-secondary-700);
+        padding-inline: 16px;
+        box-sizing: border-box;
+        -moz-box-sizing: border-box;
+        -webkit-box-sizing: border-box;
       }
     }
   }

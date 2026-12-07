@@ -1,9 +1,20 @@
 <!doctype html>
-<html lang="en" dir="rtl">
+<html lang="fa" dir="rtl">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="هر آنچه که نیاز دارید با بهترین قیمت از دیجی‌کالا بخرید! جدیدترین انواع گوشی موبایل، لپ تاپ، لباس، لوازم آرایشی و بهداشتی، کتاب، لوازم خانگی، خودرو و... با امکان تعویض و مرجوعی آسان | ✓ارسال رايگان ✓پرداخت در محل ✓ضمانت بازگشت کالا - برای خرید کلیک کنید!"
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <title>فروشگاه اینترنتی دیجی‌کالا</title>
+    <link
+      rel="shortcut icon"
+      href="./src/assets/images/footerlogo2.webp"
+      type="image/x-icon"
+    />
     <link rel="stylesheet" type="text/css" href="./src/css/main.css" />
   </head>
   <body>
@@ -57,16 +68,74 @@
                 <!-- end logo box -->
                 <!-- start search box -->
                 <div class="header-middle-search-box">
-                  <input type="text" name="" id="" placeholder="جستجو" />
+                  <input
+                    type="text"
+                    name="search-input"
+                    id=""
+                    placeholder="جستجو"
+                    autocomplete="off"
+                  />
                 </div>
                 <!-- end search box -->
               </div>
               <!-- end header middle logo box search box -->
+              <!-- start header middle notification box login box basket box -->
+              <div class="header-middle-notification-box-login-box-basket-box">
+                <!-- start notification box -->
+                <div class="notification-box">
+                  <a
+                    class="notification-box-link"
+                    aria-label="اعلان‌ها"
+                    href="/profile/notification/"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 1024 1024"
+                    >
+                      <path
+                        d="M512 117c75 0 134 19 179 50 45 31 74 73 93 116 37 86 36 179 33 217 0 8 0 16 2 23l36 128c20 72-34 144-110 144h-52c-13 34-34 64-62 87-35 30-80 46-125 46-46 0-91-16-126-46-28-23-49-53-61-87h-41c-75 0-129-72-109-144l36-128c2-7 2-15 2-23-3-38-4-131 33-217 19-43 48-85 93-116 45-31 104-50 179-50zM389 795c8 15 19 27 32 38 24 20 54 31 85 31 30 0 60-11 84-31 13-11 24-23 32-38h-233zM512 181c-64 0-110 16-142 39-33 23-56 54-71 89-31 71-31 152-28 186 1 15 0 30-5 45l-35 128c-9 32 15 63 47 63h467c33 0 57-31 48-63l-35-128c-5-15-6-30-5-45 3-34 3-115-28-186-15-35-38-66-71-89-33-23-78-39-142-39z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+                <!-- end notification box -->
+                <!-- start login box -->
+                <a class="login-box" href="">
+                  <div class="login-box-svg">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 1024 1024"
+                    >
+                      <path
+                        d="M512 139c88 0 160 71 160 160v21c0 18-14 32-32 32-18 0-32-14-32-32v-21c0-53-43-96-96-97h-213c-77 0-139 63-139 139v342c0 76 62 138 139 138h213c53 0 96-43 96-96v-21c0-18 14-32 32-32 18 0 32 14 32 32v21c0 89-72 160-160 160h-213c-112 0-203-90-203-202v-342c0-112 91-203 203-203h213zM447 361c12-12 32-12 45 0 12 13 12 33 0 46l-73 73h434c18 0 32 14 32 32 0 18-14 32-32 32h-434l73 73c12 13 12 33 0 46-13 12-33 12-45 0l-128-128c-2-2-4-5-5-7-3-5-5-10-5-16 0-9 4-17 10-23l128-128z"
+                      />
+                    </svg>
+                  </div>
+                  <span class="login-box-text">ورود | ثبت‌نام</span>
+                </a>
+                <!-- end login box -->
+                <span class="divider"></span>
+                <!-- start basket box -->
+                <div class="basket-box">
+                  <a href="/checkout/cart/" class="basket-box-link">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 1024 1024"
+                    >
+                      <path
+                        d="M896 117c18 0 32 15 32 32s-14 32-32 32h-61l-103 384h4c28 0 55 12 75 32 20 20 32 47 32 75l-1 11c-4 40-31 74-67 88 8 15 12 32 12 50 0 59-48 107-106 107-59 0-107-48-107-107 0-15 3-29 9-42h-246c6 13 9 27 9 42 0 59-48 107-107 107-59 0-107-48-107-107s48-106 107-106h497c24 0 43-19 43-43l-1-4c-1-10-5-19-12-26l-3-3c-6-5-14-9-23-9l-4-1-503 0c-31-3-58-24-66-55l-68-256c-6-22-2-46 12-65 15-18 36-29 60-29h587l22-83c3-12 13-21 25-23l6-1h85zM239 779c-23 0-43 19-43 42s20 43 43 43c24 0 43-19 43-43s-19-42-43-42zM681 779c-24 0-43 19-43 42s19 43 43 43c23 0 42-19 42-43s-19-42-42-42zM171 288c-4 0-7 2-9 4-1 2-2 5-2 7l0 2 69 256c1 5 5 8 10 8h427l74-277h-569z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+                <!-- div basket box -->
+              </div>
+              <!-- end header middle notification box login box basket box -->
             </div>
           </div>
           <!-- end header middle -->
           <!-- start header bottom -->
-          <div class="main-header-bottom"></div>
+          <nav class="main-header-bottom"></nav>
           <!-- end header bottom -->
         </header>
         <!-- end header -->

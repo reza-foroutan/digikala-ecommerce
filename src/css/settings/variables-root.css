@@ -4,4 +4,10 @@
   --color-neutral-000: #fff;
   --color-neutral-100: #f0f0f1;
   --color-secondary-700: #0d4485;
+  --dds-mode-ui-fixed-neutral-80: #333;
+  --color-neutral-200: #e0e0e2;
+  --color-button-black: #0c0c0c;
+  --dds-style-ui-dimension-2xs: 24px;
+  --spacing-base: 4px;
+  --global-radius: 8px;
 }

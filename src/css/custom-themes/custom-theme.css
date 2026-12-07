@@ -4,3 +4,10 @@
   min-height: 100%;
   position: relative;
 }
+.divider {
+  width: 1px;
+  height: 24px;
+  background-color: var(--color-neutral-200);
+  margin-left: 12px;
+  margin-right: 12px;
+}
