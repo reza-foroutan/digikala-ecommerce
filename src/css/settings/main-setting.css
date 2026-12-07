@@ -1,3 +1,4 @@
+@import url("./fonts-IRANYEKAN.css");
 @import url("./variables-root.css");
 * {
   margin: 0;
@@ -23,6 +24,7 @@ body {
   padding-right: 0px;
   background-color: var(--color-neutral-000);
   font-family: var(--font-family);
+  font-size: clamp(0.7rem, 2vw, 1.3rem);
   min-height: var(--window-inner-height);
   direction: rtl;
   width: 100%;
@@ -35,4 +37,5 @@ body {
 img {
   position: relative;
   overflow: hidden;
+  display: inline-block;
 }

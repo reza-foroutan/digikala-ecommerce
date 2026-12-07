@@ -1,5 +1,7 @@
 :root {
-  --font-family: sans-serif;
+  --font-family: "IRANYekanXFaNum", sans-serif;
   --window-inner-height: 337px;
   --color-neutral-000: #fff;
+  --color-neutral-100: #f0f0f1;
+  --color-secondary-700: #0d4485;
 }
