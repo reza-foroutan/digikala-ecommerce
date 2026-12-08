@@ -10,4 +10,9 @@
   --dds-style-ui-dimension-2xs: 24px;
   --spacing-base: 4px;
   --global-radius: 8px;
+  --color-neutral-600: #62666d;
+  --color-neutral-700: #3f4064;
+  --color-hint-text-caution-rgb: 245, 127, 23;
+  --color-hint-text-caution: #f57f17;
+  --dds-mode-ui-hint-warning-icon: #f57f17;
 }
