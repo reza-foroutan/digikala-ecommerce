@@ -15,4 +15,10 @@
   --color-hint-text-caution-rgb: 245, 127, 23;
   --color-hint-text-caution: #f57f17;
   --dds-mode-ui-hint-warning-icon: #f57f17;
+  --color-white: #fff;
+  --color-neutral-650: #424242;
+  --color-hint-object-error: #d32f2f;
+  --large-radius: 16px;
+  --color-neutral-300: #c0c2c5;
+  --color-neutral-800: #23254e;
 }
