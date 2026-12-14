@@ -242,7 +242,8 @@
             span {
               font-size: 1.9rem;
               font-weight: 700;
-              margin-left: 2px;
+              margin-right: 8px;
+              margin-top: 10px;
             }
           }
         }
