@@ -270,17 +270,34 @@
               </div>
               <div class="main-header-bottom-center-left">
                 <div class="main-header-bottom-center-left-center">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 1024 1024"
-                  >
-                    <path
-                      d="M524 149c-160 0-289 130-289 289 0 103 61 207 133 288 35 40 72 73 103 96 15 11 29 20 39 25 8 4 12 6 14 6 1 0 6-2 14-6 10-5 23-14 39-25 30-23 67-56 103-96 72-81 133-185 133-288 0-159-130-289-289-289zM171 438c0-195 158-353 353-353 195 0 353 158 353 353 0 126-74 246-149 331-39 43-79 79-113 104-17 13-34 23-48 31-13 6-28 13-43 13s-31-7-44-13c-14-8-30-18-47-31-34-25-75-61-113-104-76-85-149-205-149-331zM385 436c0-77 62-139 139-139 77 0 139 62 139 139 0 77-62 139-139 139-77 0-139-62-139-139zM524 361c-42 0-75 33-75 75 0 41 33 75 75 75 41 0 75-34 75-75 0-42-34-75-75-75z"
-                    />
-                  </svg>
-                  <p class="main-header-bottom-center-left-center-text">
-                    انتخاب آدرس
-                  </p>
+                  <label for="location-modal" class="modal-select-location">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 1024 1024"
+                    >
+                      <path
+                        d="M524 149c-160 0-289 130-289 289 0 103 61 207 133 288 35 40 72 73 103 96 15 11 29 20 39 25 8 4 12 6 14 6 1 0 6-2 14-6 10-5 23-14 39-25 30-23 67-56 103-96 72-81 133-185 133-288 0-159-130-289-289-289zM171 438c0-195 158-353 353-353 195 0 353 158 353 353 0 126-74 246-149 331-39 43-79 79-113 104-17 13-34 23-48 31-13 6-28 13-43 13s-31-7-44-13c-14-8-30-18-47-31-34-25-75-61-113-104-76-85-149-205-149-331zM385 436c0-77 62-139 139-139 77 0 139 62 139 139 0 77-62 139-139 139-77 0-139-62-139-139zM524 361c-42 0-75 33-75 75 0 41 33 75 75 75 41 0 75-34 75-75 0-42-34-75-75-75z"
+                      />
+                    </svg>
+
+                    <span class="main-header-bottom-center-left-center-text">
+                      انتخاب آدرس
+                    </span>
+                  </label>
+
+                  <input type="checkbox" id="location-modal" />
+
+                  <div class="modal">
+                    <div class="modal-content">
+                      <label for="location-modal" class="modal-close">
+                        &times;
+                      </label>
+
+                      <h3>انتخاب آدرس</h3>
+
+                      <p>لطفاً آدرس موردنظر خود را انتخاب کنید.</p>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -510,29 +527,46 @@
               </a>
               <!-- item -->
               <!-- more -->
+
               <div class="main-category-widget-center-wrapper-more">
-                <a
+                <input type="checkbox" id="more-modal" />
+
+                <label
+                  for="more-modal"
                   class="main-category-widget-center-wrapper-more-link"
-                  href=""
                 >
-                  <div>
-                    <div
-                      class="main-category-widget-center-wrapper-more-circle"
+                  <div class="main-category-widget-center-wrapper-more-circle">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 1024 1024"
                     >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 1024 1024"
-                      >
-                        <path
-                          d="M715 512c0-30 24-54 54-54 30 0 54 24 54 54 0 30-24 54-54 54-30 0-54-24-54-54zM458 512c0-30 24-54 54-54 30 0 54 24 54 54 0 30-24 54-54 54-30 0-54-24-54-54zM201 512c0-30 24-54 54-54 30 0 54 24 54 54 0 30-24 54-54 54-30 0-54-24-54-54z"
-                        />
-                      </svg>
-                    </div>
-                    <p class="main-category-widget-center-wrapper-more-text">
-                      بیشتر
-                    </p>
+                      <path
+                        d="M715 512c0-30 24-54 54-54 30 0 54 24 54 54 0 30-24 54-54 54-30 0-54-24-54-54zM458 512c0-30 24-54 54-54 54 0 54 24 54 54 0 30-24 54-54 54-30 0-54-24-54-54zM201 512c0-30 24-54 54-54 30 0 54 24 54 54 0 30-24 54-54 54-30 0-54-24-54-54z"
+                      />
+                    </svg>
                   </div>
-                </a>
+
+                  <p class="main-category-widget-center-wrapper-more-text">
+                    بیشتر
+                  </p>
+                </label>
+
+                <div class="more-modal">
+                  <div class="more-modal-content">
+                    <label for="more-modal" class="more-modal-close">
+                      &times;
+                    </label>
+
+                    <h3>دسته‌بندی‌های بیشتر</h3>
+
+                    <div class="more-modal-items">
+                      <a href="#">دسته‌بندی اول</a>
+                      <a href="#">دسته‌بندی دوم</a>
+                      <a href="#">دسته‌بندی سوم</a>
+                      <a href="#">دسته‌بندی چهارم</a>
+                    </div>
+                  </div>
+                </div>
               </div>
 
               <!-- more -->
@@ -540,6 +574,7 @@
           </div>
         </div>
         <!-- end category widget -->
+
         <!-- start amazing -->
         <div class="main-amazing">
           <div class="main-amazing-center">
@@ -1870,7 +1905,9 @@
           </div>
         </div>
         <!-- end four images -->
+
         <!-- start Based on your taste -->
+
         <div class="main-based-your-taste">
           <div class="main-based-your-taste-center">
             <div class="based-your-taste-center-title">
@@ -1880,17 +1917,28 @@
               </div>
               <div class="based-your-taste-center-title-all-more">
                 <a class="based-your-taste-center-title-all-more-link" href="">
-                  <div class="based-your-taste-center-title-all-more-link-wrapper">
+                  <div
+                    class="based-your-taste-center-title-all-more-link-wrapper"
+                  >
                     <span>مشاهده همه</span>
-                    <span><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'><path d='M575 276c12-12 32-12 45 0s12 33 0 45l-191 191 191 191c12 12 12 32 0 45s-33 12-45 0l-214-213c-12-13-12-33 0-46l214-213z'/></svg></span>
+                    <span>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 1024 1024"
+                      >
+                        <path
+                          d="M575 276c12-12 32-12 45 0s12 33 0 45l-191 191 191 191c12 12 12 32 0 45s-33 12-45 0l-214-213c-12-13-12-33 0-46l214-213z"
+                        />
+                      </svg>
+                    </span>
                   </div>
                 </a>
               </div>
             </div>
-            <div>12</div>
+            <div class="based-your-taste-slider"></div>
           </div>
         </div>
-        <!-- end Based on your taste -->
+        <!-- end  Based on your taste -->
       </main>
       <!-- end main content -->
       <!-- start footer -->
@@ -1937,8 +1985,6 @@
         },
       });
     </script>
-    <!-- end project -->
-    <!-- end script -->
     <!-- end project -->
   </body>
 </html>
