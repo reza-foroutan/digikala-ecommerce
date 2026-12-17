@@ -21,4 +21,7 @@
   --large-radius: 16px;
   --color-neutral-300: #c0c2c5;
   --color-neutral-800: #23254e;
+  --color-neutral-200: #e0e0e2;
+  --color-button-primary: #ef4056;
+  --color-button-text-primary: #fff;
 }

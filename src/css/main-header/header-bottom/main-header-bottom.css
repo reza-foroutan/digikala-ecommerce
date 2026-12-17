@@ -164,61 +164,87 @@
       line-height: 2.17;
       color: var(--color-hint-text-caution);
     }
-
-    /* مخفی کردن checkbox */
-    #location-modal {
-      display: none;
-    }
-
-    /* پس زمینه مودال */
-    .modal {
-      display: none;
-      position: fixed;
-      inset: 0;
+  }
+}
+.modal-select-location-box {
+  position: fixed;
+  inset: 0;
+  background-color: var(--color-neutral-000);
+  z-index: 999999;
+  align-items: center;
+  justify-content: center;
+  padding-left: 20px;
+  padding-right: 20px;
+  height: 620px;
+  width: 780px;
+  box-sizing: border-box;
+  top: calc(50% - 620px / 2) !important;
+  right: calc(50% - 620px / 2);
+  min-width: 460px;
+  max-width: 80vw;
+  max-height: 80vh;
+  transition: all 2.5s;
+  top: 50%;
+  left: 50%;
+  border-radius: var(--large-radius);
+  .modal-select-location-box-heading-close {
+    width: 100%;
+    height: 92px;
+    border-bottom: 1px solid var(--color-neutral-200);
+    .modal-select-location-box-heading-close-title-close {
       width: 100%;
-      height: 100%;
-      background: rgba(0, 0, 0, 0.5);
-      z-index: 999999;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      box-sizing: border-box;
-    }
-
-    /* نمایش مودال */
-    #location-modal:checked ~ .modal {
+      height: 42px;
       display: flex;
+      justify-content: space-between;
+      align-items: center;
+      .modal-select-location-box-heading-close-title-close-title {
+      }
+      .modal-select-location-box-heading-close-title-close-title-close {
+        svg {
+          width: 24px;
+          height: 24px;
+          fill: #5c5c5c;
+        }
+      }
     }
-
-    /* محتوای مودال */
-    .modal-content {
-      position: relative;
+    .modal-select-location-box-heading-delivered {
       width: 100%;
-      max-width: 500px;
-      min-height: 200px;
-      background: #fff;
-      border-radius: 12px;
-      padding: 30px;
+      height: 42px;
+    }
+  }
+  .modal-select-location-map {
+    width: 100%;
+    height: 405px;
+    background-color: blueviolet;
+    margin-bottom: 10px;
+  }
+  .btn-select-Location {
+    width: 100%;
+    height: 48px;
+    margin-bottom: 10px;
+    .btn-select-Location-click {
+      width: 100%;
+      background-color: var(--color-button-primary);
+      color: var(--color-button-text-primary);
+      border: 1px solid var(--color-button-primary);
+      padding-top: calc(3 * var(--spacing-base));
+      padding-bottom: calc(3 * var(--spacing-base));
+      padding-right: calc(4 * var(--spacing-base));
+      padding-left: calc(4 * var(--spacing-base));
       box-sizing: border-box;
-      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
-    }
-
-    /* دکمه بستن */
-    .modal-close {
-      position: absolute;
-      top: 10px;
-      left: 15px;
-      font-size: 30px;
-      color: #f44336;
+      height: 48px;
       cursor: pointer;
-      line-height: 1;
-    }
-
-    /* موبایل */
-    @media (max-width: 576px) {
-      .modal-content {
-        max-width: 100%;
-        padding: 25px 20px;
+      outline: none;
+      align-items: center;
+      transition: top 0.3s ease-in-out;
+      overflow: hidden;
+      border-radius: var(--global-radius);
+      display: flex;
+      justify-content: center;
+      span {
+        font-size: 1.4rem;
+        font-weight: 700;
+        line-height: 2.15;
       }
     }
   }
