@@ -22,12 +22,16 @@
       cursor: pointer;
       margin-left: 12px;
       position: relative;
+      transition: 300ms;
       svg {
         color: var(--dds-mode-ui-fixed-neutral-80);
         width: 24px;
         height: 24px;
         fill: rgb(51, 51, 51);
       }
+    }
+    &:hover {
+      transform: scale(0.9, 0.9);
     }
   }
   .login-box {
@@ -76,6 +80,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    transition: 300ms;
     .basket-box-link {
       padding: 8px;
       box-sizing: border-box;
@@ -91,6 +96,9 @@
         width: 24px;
         height: 24px;
       }
+    }
+    &:hover {
+      transform: scale(0.9, 0.9);
     }
   }
 }

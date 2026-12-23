@@ -51,6 +51,10 @@
           height: 100%;
           align-items: center;
           svg {
+            width: 18px;
+            height: 18px;
+            margin-left: 8px;
+            fill: #333;
           }
           p {
             color: var(--color-neutral-700);

@@ -167,87 +167,72 @@
     }
   }
 }
-.modal-select-location-box {
-  display: none;
+.modal-box {
+  width: 800px;
+  height: 400px;
+  background-color: yellowgreen;
+  z-index: 9999999999999999;
   position: fixed;
-  inset: 0;
-  background-color: var(--color-neutral-000);
-  z-index: 999999;
-  align-items: center;
-  justify-content: center;
-  padding-left: 20px;
-  padding-right: 20px;
+  inset: 0px;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 5;
+  flex-direction: column;
+  transition: opacity 0.25s ease-in-out;
+  display: flex;
   height: 620px;
   width: 780px;
-  box-sizing: border-box;
-  top: calc(50% - 620px / 2) !important;
-  right: calc(50% - 620px / 2);
   min-width: 460px;
   max-width: 80vw;
   max-height: 80vh;
   transition: all 2.5s;
   top: 50%;
   left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--color-neutral-000);
   border-radius: var(--large-radius);
-  .modal-select-location-box-heading-close {
+  overflow-y: hidden;
+  display: none;
+  .modal-box-heading {
     width: 100%;
     height: 92px;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+    background-color: var(--color-neutral-000);
+    padding-top: 16px;
+    padding-bottom: 16px;
     border-bottom: 1px solid var(--color-neutral-200);
-    .modal-select-location-box-heading-close-title-close {
-      width: 100%;
-      height: 42px;
+    display: flex;
+    align-items: center;
+
+    .modal-box-heading-wrapper {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      .modal-select-location-box-heading-close-title-close-title {
-      }
-      .modal-select-location-box-heading-close-title-close-title-close {
-        svg {
-          width: 24px;
-          height: 24px;
-          fill: #5c5c5c;
+      flex-direction: column;
+      width: 100%;
+      margin-bottom: 10px;
+      .modal-box-heading-wrapper-close-title {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 46px;
+        width: 100%;
+        .modal-box-heading-wrapper-close-title-title {
+        }
+        .modal-box-close {
+          cursor: pointer;
+          svg {
+            width: 24px;
+            height: 24px;
+            fill: #5c5c5c;
+          }
         }
       }
     }
-    .modal-select-location-box-heading-delivered {
-      width: 100%;
-      height: 42px;
-    }
-  }
-  .modal-select-location-map {
-    width: 100%;
-    height: 405px;
-    background-color: blueviolet;
-    margin-bottom: 10px;
-  }
-  .btn-select-Location {
-    width: 100%;
-    height: 48px;
-    margin-bottom: 10px;
-    .btn-select-Location-click {
-      width: 100%;
-      background-color: var(--color-button-primary);
-      color: var(--color-button-text-primary);
-      border: 1px solid var(--color-button-primary);
-      padding-top: calc(3 * var(--spacing-base));
-      padding-bottom: calc(3 * var(--spacing-base));
-      padding-right: calc(4 * var(--spacing-base));
-      padding-left: calc(4 * var(--spacing-base));
-      box-sizing: border-box;
-      height: 48px;
-      cursor: pointer;
-      outline: none;
-      align-items: center;
-      transition: top 0.3s ease-in-out;
-      overflow: hidden;
-      border-radius: var(--global-radius);
-      display: flex;
-      justify-content: center;
-      span {
-        font-size: 1.4rem;
-        font-weight: 700;
-        line-height: 2.15;
-      }
+    .modal-box-description {
+      font-size: 1.2rem;
+      color: var(--color-neutral-500);
+      font-weight: 400;
+      line-height: 2.17;
     }
   }
 }
